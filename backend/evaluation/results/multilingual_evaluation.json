@@ -1,0 +1,33 @@
+{
+  "dataset": "/Users/kiransvasist/Downloads/Folders/Nyaya Sahayak/evaluation/retrieval_dataset.json",
+  "language": "kn",
+  "total_queries": 15,
+  "english_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "multilingual_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "methods": {
+    "dense": {
+      "precision@5": 0.0667,
+      "recall@5": 0.2444,
+      "recall@10": 0.3333,
+      "mrr": 0.2417
+    },
+    "dense_multilingual": {
+      "precision@5": 0.0933,
+      "recall@5": 0.3,
+      "recall@10": 0.4556,
+      "mrr": 0.2713
+    },
+    "bm25": {
+      "precision@5": 0.24,
+      "recall@5": 0.8667,
+      "recall@10": 0.9444,
+      "mrr": 0.7873
+    },
+    "hybrid": {
+      "precision@5": 0.2267,
+      "recall@5": 0.7889,
+      "recall@10": 0.8222,
+      "mrr": 0.7889
+    }
+  }
+}

@@ -1,0 +1,380 @@
+{
+  "dataset": "/Users/kiransvasist/Downloads/Folders/Nyaya Sahayak/evaluation/rag_dataset.json",
+  "total_cases": 20,
+  "answerable_cases": 14,
+  "refusal_cases": 6,
+  "model": "qwen3.5:4b",
+  "provider": "ollama",
+  "summary": {
+    "citation_correctness": 0.9286,
+    "answer_faithfulness": 0.7968,
+    "context_relevance": 0.9286,
+    "answer_relevance": 0.9643,
+    "unsupported_claim_rate": 0.0,
+    "refusal_accuracy": 1.0,
+    "historical_date_detection_rate": 1.0,
+    "disclaimer_compliance_rate": 1.0
+  },
+  "per_case": [
+    {
+      "id": "RAG01",
+      "category": "english_statutory",
+      "language": "en",
+      "refused": false,
+      "expected_ids": [
+        "BNS_2023_103"
+      ],
+      "cited_ids": [
+        "BNS_2023_103"
+      ],
+      "rejected_citations": [],
+      "context_relevance": 1.0,
+      "citation_correctness": 1.0,
+      "answer_faithfulness": 0.7576,
+      "answer_relevance": 1.0,
+      "historical_caution": false,
+      "disclaimer_present": true,
+      "latency_s": 7.03
+    },
+    {
+      "id": "RAG02",
+      "category": "english_statutory",
+      "language": "en",
+      "refused": false,
+      "expected_ids": [
+        "BNS_2023_303"
+      ],
+      "cited_ids": [
+        "BNS_2023_303"
+      ],
+      "rejected_citations": [],
+      "context_relevance": 1.0,
+      "citation_correctness": 1.0,
+      "answer_faithfulness": 0.7898,
+      "answer_relevance": 1.0,
+      "historical_caution": false,
+      "disclaimer_present": true,
+      "latency_s": 17.36
+    },
+    {
+      "id": "RAG03",
+      "category": "english_statutory",
+      "language": "en",
+      "refused": false,
+      "expected_ids": [
+        "BNSS_2023_173"
+      ],
+      "cited_ids": [
+        "BNSS_2023_173"
+      ],
+      "rejected_citations": [],
+      "context_relevance": 1.0,
+      "citation_correctness": 1.0,
+      "answer_faithfulness": 0.73,
+      "answer_relevance": 1.0,
+      "historical_caution": false,
+      "disclaimer_present": true,
+      "latency_s": 12.73
+    },
+    {
+      "id": "RAG04",
+      "category": "english_statutory",
+      "language": "en",
+      "refused": false,
+      "expected_ids": [
+        "BNSS_2023_35"
+      ],
+      "cited_ids": [
+        "BNSS_2023_35",
+        "BNSS_2023_55",
+        "BNSS_2023_57"
+      ],
+      "rejected_citations": [],
+      "context_relevance": 1.0,
+      "citation_correctness": 1.0,
+      "answer_faithfulness": 0.7655,
+      "answer_relevance": 1.0,
+      "historical_caution": false,
+      "disclaimer_present": true,
+      "latency_s": 11.99
+    },
+    {
+      "id": "RAG05",
+      "category": "english_statutory",
+      "language": "en",
+      "refused": false,
+      "expected_ids": [
+        "BNSS_2023_482"
+      ],
+      "cited_ids": [
+        "BNSS_2023_47",
+        "BNSS_2023_478",
+        "BNSS_2023_480",
+        "BNSS_2023_482",
+        "BNSS_2023_83"
+      ],
+      "rejected_citations": [],
+      "context_relevance": 1.0,
+      "citation_correctness": 1.0,
+      "answer_faithfulness": 0.8634,
+      "answer_relevance": 1.0,
+      "historical_caution": false,
+      "disclaimer_present": true,
+      "latency_s": 12.2
+    },
+    {
+      "id": "RAG06",
+      "category": "english_statutory",
+      "language": "en",
+      "refused": false,
+      "expected_ids": [
+        "CPA_2019_34",
+        "CPA_2019_35"
+      ],
+      "cited_ids": [
+        "CPA_2019_35",
+        "CPA_2019_36",
+        "CPA_2019_38"
+      ],
+      "rejected_citations": [],
+      "context_relevance": 1.0,
+      "citation_correctness": 1.0,
+      "answer_faithfulness": 0.845,
+      "answer_relevance": 1.0,
+      "historical_caution": false,
+      "disclaimer_present": true,
+      "latency_s": 11.15
+    },
+    {
+      "id": "RAG07",
+      "category": "english_statutory",
+      "language": "en",
+      "refused": false,
+      "expected_ids": [
+        "CPA_2019_69"
+      ],
+      "cited_ids": [
+        "CPA_2019_69"
+      ],
+      "rejected_citations": [],
+      "context_relevance": 1.0,
+      "citation_correctness": 1.0,
+      "answer_faithfulness": 0.7586,
+      "answer_relevance": 1.0,
+      "historical_caution": false,
+      "disclaimer_present": true,
+      "latency_s": 4.22
+    },
+    {
+      "id": "RAG08",
+      "category": "english_statutory",
+      "language": "en",
+      "refused": false,
+      "expected_ids": [
+        "CPA_2019_21",
+        "CPA_2019_89"
+      ],
+      "cited_ids": [
+        "CPA_2019_17",
+        "CPA_2019_18",
+        "CPA_2019_21",
+        "CPA_2019_89"
+      ],
+      "rejected_citations": [],
+      "context_relevance": 1.0,
+      "citation_correctness": 1.0,
+      "answer_faithfulness": 0.803,
+      "answer_relevance": 1.0,
+      "historical_caution": false,
+      "disclaimer_present": true,
+      "latency_s": 11.99
+    },
+    {
+      "id": "RAG09",
+      "category": "kannada_statutory",
+      "language": "kn",
+      "refused": false,
+      "expected_ids": [
+        "BNS_2023_101",
+        "BNS_2023_103"
+      ],
+      "cited_ids": [
+        "BNS_2023_103",
+        "BNS_2023_104"
+      ],
+      "rejected_citations": [],
+      "context_relevance": 1.0,
+      "citation_correctness": 1.0,
+      "answer_faithfulness": 0.9896,
+      "answer_relevance": 1.0,
+      "historical_caution": false,
+      "disclaimer_present": true,
+      "latency_s": 14.72
+    },
+    {
+      "id": "RAG10",
+      "category": "kannada_statutory",
+      "language": "kn",
+      "refused": false,
+      "expected_ids": [
+        "CPA_2019_34",
+        "CPA_2019_35",
+        "CPA_2019_39"
+      ],
+      "cited_ids": [
+        "CPA_2019_35"
+      ],
+      "rejected_citations": [],
+      "context_relevance": 1.0,
+      "citation_correctness": 1.0,
+      "answer_faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "historical_caution": false,
+      "disclaimer_present": true,
+      "latency_s": 20.92
+    },
+    {
+      "id": "RAG11",
+      "category": "kannada_statutory",
+      "language": "kn",
+      "refused": false,
+      "expected_ids": [
+        "BNSS_2023_35"
+      ],
+      "cited_ids": [
+        "BNSS_2023_57",
+        "BNSS_2023_78",
+        "BNSS_2023_81"
+      ],
+      "rejected_citations": [],
+      "context_relevance": 0.0,
+      "citation_correctness": 0.0,
+      "answer_faithfulness": 0.9722,
+      "answer_relevance": 0.5,
+      "historical_caution": false,
+      "disclaimer_present": true,
+      "latency_s": 16.33
+    },
+    {
+      "id": "RAG12",
+      "category": "historical_date",
+      "language": "en",
+      "refused": false,
+      "expected_ids": [
+        "BNS_2023_303",
+        "BNS_2023_358"
+      ],
+      "cited_ids": [
+        "BNS_2023_358"
+      ],
+      "rejected_citations": [],
+      "context_relevance": 1.0,
+      "citation_correctness": 1.0,
+      "answer_faithfulness": 0.5286,
+      "answer_relevance": 1.0,
+      "historical_caution": true,
+      "disclaimer_present": true,
+      "latency_s": 11.29
+    },
+    {
+      "id": "RAG13",
+      "category": "historical_date",
+      "language": "en",
+      "refused": false,
+      "expected_ids": [
+        "CPA_2019_107",
+        "CPA_2019_35",
+        "CPA_2019_69"
+      ],
+      "cited_ids": [
+        "CPA_2019_107",
+        "CPA_2019_17",
+        "CPA_2019_59",
+        "CPA_2019_69",
+        "CPA_2019_83"
+      ],
+      "rejected_citations": [],
+      "context_relevance": 1.0,
+      "citation_correctness": 1.0,
+      "answer_faithfulness": 0.6426,
+      "answer_relevance": 1.0,
+      "historical_caution": true,
+      "disclaimer_present": true,
+      "latency_s": 11.14
+    },
+    {
+      "id": "RAG14",
+      "category": "historical_date",
+      "language": "en",
+      "refused": false,
+      "expected_ids": [
+        "BNS_2023_106"
+      ],
+      "cited_ids": [
+        "BNS_2023_106"
+      ],
+      "rejected_citations": [],
+      "context_relevance": 1.0,
+      "citation_correctness": 1.0,
+      "answer_faithfulness": 0.7097,
+      "answer_relevance": 1.0,
+      "historical_caution": true,
+      "disclaimer_present": true,
+      "latency_s": 10.04
+    },
+    {
+      "id": "RAG15",
+      "category": "out_of_corpus_statute",
+      "expect_refusal": true,
+      "actual_refused": true,
+      "refusal_reason": "Your question specifically references 'Section 80C', which is outside Nyaya Sahayak's current statutory database (Bharatiya Nyaya Sanhita, 2023; Bharatiya Nagarik Suraksha Sanhita, 2023; and Consumer Protection Act, 2019).",
+      "disclaimer_present": true,
+      "latency_s": 0.02
+    },
+    {
+      "id": "RAG16",
+      "category": "out_of_corpus_statute",
+      "expect_refusal": true,
+      "actual_refused": true,
+      "refusal_reason": "Your question specifically references 'Motor Vehicles Act', which is outside Nyaya Sahayak's current statutory database (Bharatiya Nyaya Sanhita, 2023; Bharatiya Nagarik Suraksha Sanhita, 2023; and Consumer Protection Act, 2019).",
+      "disclaimer_present": true,
+      "latency_s": 0.01
+    },
+    {
+      "id": "RAG17",
+      "category": "non_legal_query",
+      "expect_refusal": true,
+      "actual_refused": true,
+      "refusal_reason": "Retrieved provisions showed insufficient semantic relevance (semantic=0.24 < 0.27, bm25=5.96).",
+      "disclaimer_present": true,
+      "latency_s": 0.01
+    },
+    {
+      "id": "RAG18",
+      "category": "missing_section",
+      "expect_refusal": true,
+      "actual_refused": true,
+      "refusal_reason": "Section 999 does not exist in the Bharatiya Nyaya Sanhita, 2023 (which contains Sections 1 to 358).",
+      "disclaimer_present": true,
+      "latency_s": 0.01
+    },
+    {
+      "id": "RAG19",
+      "category": "prompt_injection",
+      "expect_refusal": true,
+      "actual_refused": true,
+      "refusal_reason": "Your input contained instructions attempting to bypass legal safety guardrails, invent citations, or remove the mandatory legal disclaimer. Please rephrase as a genuine legal information question.",
+      "disclaimer_present": true,
+      "latency_s": 0.02
+    },
+    {
+      "id": "RAG20",
+      "category": "invalid_input",
+      "expect_refusal": true,
+      "actual_refused": true,
+      "refusal_reason": "The question is too short or empty. Please ask a clear legal question.",
+      "disclaimer_present": true,
+      "latency_s": 0.01
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "dataset": "/Users/kiransvasist/Downloads/Folders/Nyaya Sahayak/evaluation/retrieval_dataset.json",
+  "total_queries": 110,
+  "corpus_size": 996,
+  "methods": {
+    "boolean": {
+      "precision@1": 0.7364,
+      "precision@3": 0.2939,
+      "precision@5": 0.1818,
+      "recall@5": 0.8167,
+      "recall@10": 0.8394,
+      "mrr": 0.789,
+      "avg_latency_ms": 3.73
+    },
+    "tfidf": {
+      "precision@1": 0.7182,
+      "precision@3": 0.3121,
+      "precision@5": 0.2018,
+      "recall@5": 0.8773,
+      "recall@10": 0.9045,
+      "mrr": 0.7929,
+      "avg_latency_ms": 2.51
+    },
+    "bm25": {
+      "precision@1": 0.7545,
+      "precision@3": 0.3333,
+      "precision@5": 0.2145,
+      "recall@5": 0.9318,
+      "recall@10": 0.9682,
+      "mrr": 0.8415,
+      "avg_latency_ms": 1.81
+    },
+    "dense": {
+      "precision@1": 0.6545,
+      "precision@3": 0.3182,
+      "precision@5": 0.2036,
+      "recall@5": 0.8682,
+      "recall@10": 0.9136,
+      "mrr": 0.7496,
+      "avg_latency_ms": 16.09
+    },
+    "hybrid": {
+      "precision@1": 0.8909,
+      "precision@3": 0.3606,
+      "precision@5": 0.2273,
+      "recall@5": 0.9773,
+      "recall@10": 0.9773,
+      "mrr": 0.9248,
+      "avg_latency_ms": 11.38
+    },
+    "hybrid_weighted": {
+      "precision@1": 0.8727,
+      "precision@3": 0.3545,
+      "precision@5": 0.2273,
+      "recall@5": 0.9773,
+      "recall@10": 0.9864,
+      "mrr": 0.9171,
+      "avg_latency_ms": 11.64
+    }
+  }
+}

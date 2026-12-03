@@ -1,0 +1,32 @@
+[
+  {
+    "id": "6fc22fa78213",
+    "timestamp": "2026-11-29T15:02:21.655350+00:00",
+    "question": "Someone cheated me of ₹50,000, which section applies",
+    "answer": "* Cheating by deceiving someone to deliver property is punishable under BNS Section 318.\n* Cheating by pretending to be another person is punishable under BNS Section 319.\nNote: General legal information only — not legal advice.",
+    "citations": [
+      "BNS-318",
+      "BNS-319",
+      "BNSS-244"
+    ],
+    "top_score": 0.6867,
+    "language": "en",
+    "ai_mode": "gemini",
+    "refused": false
+  },
+  {
+    "id": "17228f8527b8",
+    "timestamp": "2026-11-29T15:04:39.506346+00:00",
+    "question": "Someone cheated me of ₹50,000, which section applies",
+    "answer": "* BNS Section 318 applies for general cheating.\n* BNS Section 319 applies if cheating involves personation.\nಗಮನಿಸಿ: ಸಾಮಾನ್ಯ ಕಾನೂನು ಮಾಹಿತಿ ಮಾತ್ರ — ಕಾನೂನು ಸಲಹೆಯಲ್ಲ.",
+    "citations": [
+      "BNS-318",
+      "BNS-319",
+      "BNSS-244"
+    ],
+    "top_score": 0.6867,
+    "language": "kn",
+    "ai_mode": "gemini",
+    "refused": false
+  }
+]

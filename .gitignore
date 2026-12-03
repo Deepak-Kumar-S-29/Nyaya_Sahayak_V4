@@ -1,0 +1,12 @@
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+__MACOSX/
+.pytest_cache/
+data/history.json
+data/nyaya_sahayak.db
+*.pdf
+.env
+frontend/dist/
