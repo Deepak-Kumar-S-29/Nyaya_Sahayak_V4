@@ -133,6 +133,7 @@ def lambda_handler(event, context):
     return {
         'message': 'Output saved successfully'
     }
+    ok
 
 {
   "bucket": "serverless-lab-project",
