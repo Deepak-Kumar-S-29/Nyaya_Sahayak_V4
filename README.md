@@ -55,3 +55,87 @@ backend/     FastAPI app, retrieval, RAG, summariser
 frontend/    React app
 data/        1,001 legal sections + judgments
 
+
+name: CI-CD
+
+on: push
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - run: test -f index.html
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: .
+
+      - uses: actions/deploy-pages@v4
+
+def lambda_handler(event, context):
+    bucket = event['bucket']
+    key = event['key']
+
+    if not key.endswith('.txt'):
+        raise Exception("Invalid file format")
+
+    return {
+        'bucket': bucket,
+        'key': key,
+        'status': 'Valid'
+    }
+
+import boto3
+
+s3 = boto3.client('s3')
+
+def lambda_handler(event, context):
+    bucket = event['bucket']
+    key = event['key']
+
+    response = s3.get_object(
+        Bucket=bucket,
+        Key=key
+    )
+
+    data = response['Body'].read().decode('utf-8')
+    processed_data = data.upper()
+
+    return {
+        'bucket': bucket,
+        'processed_data': processed_data
+    }
+
+import boto3
+
+s3 = boto3.client('s3')
+
+def lambda_handler(event, context):
+    bucket = event['bucket']
+    data = event['processed_data']
+
+    s3.put_object(
+        Bucket=bucket,
+        Key='output/output.txt',
+        Body=data
+    )
+
+    return {
+        'message': 'Output saved successfully'
+    }
+
+{
+  "bucket": "serverless-lab-project",
+  "key": "input/input.txt"
+}
+
